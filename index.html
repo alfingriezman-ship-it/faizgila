@@ -1,0 +1,544 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Digital Learning &amp; Attendance
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+     <a class="flex items-center space-x-2" href="#">
+      <img alt="Logo with letters DL for Digital Learning" class="h-10 w-10 rounded-full" height="40" src="https://storage.googleapis.com/a1aa/image/41a3533b-cee2-4e61-f4a0-e4290426ea7f.jpg" width="40"/>
+      <span class="font-semibold text-xl text-indigo-600">
+       Learn &amp; Attend
+      </span>
+     </a>
+     <div class="hidden md:flex space-x-8">
+      <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#learning">
+       Learning
+      </a>
+      <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#attendance">
+       Attendance
+      </a>
+      <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#about">
+       About
+      </a>
+     </div>
+     <div class="md:hidden">
+      <button aria-label="Toggle menu" class="text-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-600" id="menu-btn">
+       <i class="fas fa-bars fa-lg">
+       </i>
+      </button>
+     </div>
+    </div>
+   </div>
+   <div class="hidden md:hidden bg-white border-t border-gray-200" id="mobile-menu">
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#learning">
+     Learning
+    </a>
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#attendance">
+     Attendance
+    </a>
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#about">
+     About
+    </a>
+   </div>
+  </nav>
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+   <!-- Hero Section -->
+   <section class="text-center max-w-4xl mx-auto mb-16">
+    <h1 class="text-4xl sm:text-5xl font-extrabold text-indigo-700 mb-4">
+     Digital Learning &amp; Attendance System
+    </h1>
+    <p class="text-gray-600 text-lg sm:text-xl">
+     Empower your learning journey and track attendance seamlessly with our all-in-one platform.
+    </p>
+    <img alt="Illustration showing a person using a laptop for digital learning and attendance tracking with icons of calendar, check marks, and books" class="mx-auto mt-8 rounded-lg shadow-lg" height="300" src="https://storage.googleapis.com/a1aa/image/95dcef6a-49d7-47cb-d509-fc3caafc8bf9.jpg" width="600"/>
+   </section>
+   <!-- Learning Section -->
+   <section class="mb-20" id="learning">
+    <h2 class="text-3xl font-semibold text-indigo-700 mb-8 text-center">
+     Learning Modules
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing a person working on a computer with digital skills icons around" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/456918a4-ecd4-494c-dae7-8a9b2915fb63.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Basics of Digital Skills
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Learn the fundamentals of digital literacy including internet navigation, email, and basic software.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing people collaborating online using various digital tools on laptops and tablets" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/7ca76295-538a-4aee-d20e-aa47bb58c3c4.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Online Collaboration Tools
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Master tools like Google Workspace, Microsoft Teams, and Slack to collaborate effectively online.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing a shield icon with a lock and digital security symbols representing cybersecurity" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/22968006-37b3-44e4-0e4f-9570109790fb.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Cybersecurity Essentials
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Understand the basics of online safety, password management, and protecting your digital identity.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing a spreadsheet with charts and graphs representing data analysis in Excel" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/d2d544b2-23ee-491c-df06-ed1793a12009.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Data Analysis with Excel
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Learn how to organize, analyze, and visualize data using Microsoft Excel tools and formulas.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing code snippets on a computer screen representing programming introduction" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/9fe6f4f2-d527-4b95-261f-31763a7528e9.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Introduction to Programming
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Get started with programming concepts using Python, including variables, loops, and functions.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+      <img alt="Image showing a person working remotely on a laptop with a coffee cup and notes" class="rounded-md mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/a40ea52f-4ae4-4e4c-6621-a743c9180561.jpg" width="400"/>
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+       Effective Remote Work
+      </h3>
+      <p class="text-gray-600 flex-grow">
+       Tips and best practices to stay productive and maintain work-life balance while working remotely.
+      </p>
+      <button class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded transition" type="button">
+       Start Learning
+      </button>
+     </article>
+    </div>
+   </section>
+   <!-- Attendance Section -->
+   <section class="mb-20 max-w-3xl mx-auto bg-white rounded-lg shadow-md p-8" id="attendance">
+    <h2 class="text-3xl font-semibold text-indigo-700 mb-6 text-center">
+     Attendance
+    </h2>
+    <form class="space-y-6" id="attendance-form">
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="name">
+       Full Name
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" id="name" name="name" placeholder="Enter your full name" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="email">
+       Email Address
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" id="email" name="email" placeholder="Enter your email" required="" type="email"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="date">
+       Date
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" id="date" name="date" required="" type="date"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-medium mb-2" for="status">
+       Attendance Status
+      </label>
+      <select class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" id="status" name="status" required="">
+       <option disabled="" selected="" value="">
+        Select status
+       </option>
+       <option value="present">
+        Present
+       </option>
+       <option value="absent">
+        Absent
+       </option>
+       <option value="late">
+        Late
+       </option>
+       <option value="excused">
+        Excused
+       </option>
+      </select>
+     </div>
+     <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded transition" type="submit">
+      Submit Attendance
+     </button>
+    </form>
+    <div class="mt-10">
+     <h3 class="text-2xl font-semibold text-indigo-700 mb-4 text-center">
+      Attendance Records
+     </h3>
+     <div class="overflow-x-auto">
+      <table class="min-w-full border border-gray-200 rounded-md overflow-hidden">
+       <thead class="bg-indigo-100 text-indigo-700 font-semibold">
+        <tr>
+         <th class="px-4 py-3 border-b border-indigo-200 text-left">
+          Name
+         </th>
+         <th class="px-4 py-3 border-b border-indigo-200 text-left">
+          Email
+         </th>
+         <th class="px-4 py-3 border-b border-indigo-200 text-left">
+          Date
+         </th>
+         <th class="px-4 py-3 border-b border-indigo-200 text-left">
+          Status
+         </th>
+        </tr>
+       </thead>
+       <tbody class="bg-white divide-y divide-gray-200" id="attendance-records">
+        <tr>
+         <td class="px-4 py-3">
+          John Doe
+         </td>
+         <td class="px-4 py-3">
+          john.doe@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-01
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Jane Smith
+         </td>
+         <td class="px-4 py-3">
+          jane.smith@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-01
+         </td>
+         <td class="px-4 py-3 text-red-600 font-semibold">
+          Absent
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Michael Lee
+         </td>
+         <td class="px-4 py-3">
+          michael.lee@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-01
+         </td>
+         <td class="px-4 py-3 text-yellow-600 font-semibold">
+          Late
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Sara Wilson
+         </td>
+         <td class="px-4 py-3">
+          sara.wilson@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-01
+         </td>
+         <td class="px-4 py-3 text-indigo-600 font-semibold">
+          Excused
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          David Kim
+         </td>
+         <td class="px-4 py-3">
+          david.kim@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-02
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Emily Davis
+         </td>
+         <td class="px-4 py-3">
+          emily.davis@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-02
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Chris Brown
+         </td>
+         <td class="px-4 py-3">
+          chris.brown@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-02
+         </td>
+         <td class="px-4 py-3 text-red-600 font-semibold">
+          Absent
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Anna Martinez
+         </td>
+         <td class="px-4 py-3">
+          anna.martinez@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-02
+         </td>
+         <td class="px-4 py-3 text-yellow-600 font-semibold">
+          Late
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          James Wilson
+         </td>
+         <td class="px-4 py-3">
+          james.wilson@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-03
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Olivia Taylor
+         </td>
+         <td class="px-4 py-3">
+          olivia.taylor@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-03
+         </td>
+         <td class="px-4 py-3 text-indigo-600 font-semibold">
+          Excused
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Daniel Anderson
+         </td>
+         <td class="px-4 py-3">
+          daniel.anderson@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-03
+         </td>
+         <td class="px-4 py-3 text-red-600 font-semibold">
+          Absent
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Sophia Thomas
+         </td>
+         <td class="px-4 py-3">
+          sophia.thomas@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-03
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Matthew Harris
+         </td>
+         <td class="px-4 py-3">
+          matthew.harris@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-04
+         </td>
+         <td class="px-4 py-3 text-yellow-600 font-semibold">
+          Late
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Isabella Clark
+         </td>
+         <td class="px-4 py-3">
+          isabella.clark@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-04
+         </td>
+         <td class="px-4 py-3 text-green-600 font-semibold">
+          Present
+         </td>
+        </tr>
+        <tr>
+         <td class="px-4 py-3">
+          Joshua Lewis
+         </td>
+         <td class="px-4 py-3">
+          joshua.lewis@example.com
+         </td>
+         <td class="px-4 py-3">
+          2024-06-04
+         </td>
+         <td class="px-4 py-3 text-red-600 font-semibold">
+          Absent
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </section>
+   <!-- About Section -->
+   <section class="max-w-4xl mx-auto text-center mb-20" id="about">
+    <h2 class="text-3xl font-semibold text-indigo-700 mb-6">
+     About Learn &amp; Attend
+    </h2>
+    <p class="text-gray-700 text-lg leading-relaxed">
+     Learn &amp; Attend is a modern digital platform designed to facilitate online learning and attendance tracking for students and professionals alike. Our mission is to empower users with essential digital skills and provide an easy-to-use attendance system to keep track of participation and engagement.
+    </p>
+    <img alt="Image showing a diverse team collaborating on laptops and tablets around a table, representing teamwork in digital learning" class="mx-auto mt-8 rounded-lg shadow-md" height="300" src="https://storage.googleapis.com/a1aa/image/1b8eaf1c-196f-475a-f16a-5540b044948b.jpg" width="600"/>
+   </section>
+  </main>
+  <footer class="bg-white border-t border-gray-200 py-6">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-gray-600 text-sm">
+    <p>
+     © 2024 Learn &amp; Attend. All rights reserved.
+    </p>
+    <div class="flex space-x-6 mt-4 sm:mt-0">
+     <a aria-label="Facebook" class="hover:text-indigo-600" href="#">
+      <i class="fab fa-facebook fa-lg">
+      </i>
+     </a>
+     <a aria-label="Twitter" class="hover:text-indigo-600" href="#">
+      <i class="fab fa-twitter fa-lg">
+      </i>
+     </a>
+     <a aria-label="LinkedIn" class="hover:text-indigo-600" href="#">
+      <i class="fab fa-linkedin fa-lg">
+      </i>
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script>
+   // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Attendance form submission and record adding
+    const attendanceForm = document.getElementById('attendance-form');
+    const attendanceRecords = document.getElementById('attendance-records');
+
+    attendanceForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = attendanceForm.name.value.trim();
+      const email = attendanceForm.email.value.trim();
+      const date = attendanceForm.date.value;
+      const status = attendanceForm.status.value;
+
+      if (!name || !email || !date || !status) return;
+
+      // Create new table row
+      const tr = document.createElement('tr');
+
+      // Name cell
+      const tdName = document.createElement('td');
+      tdName.className = 'px-4 py-3';
+      tdName.textContent = name;
+      tr.appendChild(tdName);
+
+      // Email cell
+      const tdEmail = document.createElement('td');
+      tdEmail.className = 'px-4 py-3';
+      tdEmail.textContent = email;
+      tr.appendChild(tdEmail);
+
+      // Date cell
+      const tdDate = document.createElement('td');
+      tdDate.className = 'px-4 py-3';
+      tdDate.textContent = date;
+      tr.appendChild(tdDate);
+
+      // Status cell with color coding
+      const tdStatus = document.createElement('td');
+      tdStatus.className = 'px-4 py-3 font-semibold';
+      tdStatus.textContent = status.charAt(0).toUpperCase() + status.slice(1);
+
+      switch (status) {
+        case 'present':
+          tdStatus.classList.add('text-green-600');
+          break;
+        case 'absent':
+          tdStatus.classList.add('text-red-600');
+          break;
+        case 'late':
+          tdStatus.classList.add('text-yellow-600');
+          break;
+        case 'excused':
+          tdStatus.classList.add('text-indigo-600');
+          break;
+        default:
+          tdStatus.classList.add('text-gray-700');
+      }
+      tr.appendChild(tdStatus);
+
+      attendanceRecords.appendChild(tr);
+
+      attendanceForm.reset();
+    });
+  </script>
+ </body>
+</html>
